@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "env": {
+    "NODE_ENV": "production",
+    "TOKEN_SECRET_KEY": "34900d8e056a0ea7f5ac271518b3acc2c1c0dc39a180f34fb1cb81b9cb1a0e94",
+    "BASE_URL": "https://no-code-app-5828cbe2-395a-4949-b5b7-24c915d8294d.vercel.app",
+    "PORT": "1111",
+    "OPEN_API_DOCS": "true",
+    "CORS_ORIGIN": "*",
+    "CORS_CREDENTIALS": "true",
+    "CORS_METHODS": "GET,POST,PUT,DELETE,OPTIONS",
+    "CORS_HEADERS": "Content-Type,Authorization,X-App-ID"
+  }
+}
